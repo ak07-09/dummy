@@ -1,0 +1,410 @@
+.itinerary-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.back-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.top-left h2 {
+  font-size: 1.5rem;
+}
+
+.top-left p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.share-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: url('https://i.pravatar.cc/100?img=11') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border: 2px solid var(--primary);
+}
+
+.hero-card {
+  display: flex;
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+}
+
+.hero-image {
+  width: 300px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-details {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.excited-text {
+  color: var(--success);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.destination-info h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.trip-stats {
+  display: flex;
+  gap: 32px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat .label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.stat .value {
+  display: block;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.ai-badge {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: rgba(157, 78, 221, 0.1);
+  border: 1px solid rgba(157, 78, 221, 0.3);
+  padding: 16px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 180px;
+}
+
+.badge-title {
+  color: var(--primary);
+  font-weight: 600;
+  margin: 8px 0 4px;
+}
+
+.badge-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.plan-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.plan-title h3 {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.plan-title p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.view-map {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.timeline {
+  position: relative;
+  margin-top: 16px;
+  padding-left: 20px;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 27px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: 1;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: stretch;
+  gap: 32px;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 0;
+  top: 40px;
+  width: 16px;
+  height: 16px;
+  background: var(--bg-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.timeline-marker .dot {
+  width: 10px;
+  height: 10px;
+  background: var(--primary);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--primary);
+}
+
+.day-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+.day-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.day-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.activity-card {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  padding: 16px;
+  gap: 20px;
+}
+
+.activity-img {
+  width: 120px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emoji-huge {
+  font-size: 3rem;
+}
+
+.activity-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.activity-content h4 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.5;
+}
+
+.activity-meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  padding-right: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 120px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.meta-val {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.meta-lbl {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.activity-action {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.icon-btn:hover {
+  background: var(--primary);
+}
+
+.itinerary-footer {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px;
+}
+
+.total-cost {
+  display: flex;
+  flex-direction: column;
+}
+
+.total-cost .label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.total-cost .value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.footer-stats {
+  display: flex;
+  gap: 40px;
+}
+
+.f-stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.f-stat .val {
+  display: block;
+  font-weight: 600;
+}
+
+.f-stat .lbl {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.customize-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
